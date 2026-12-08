@@ -1,0 +1,16 @@
+import Link from "next/link";
+import SiteHeader from "@/components/SiteHeader";
+
+export default function NotFound() {
+  return (
+    <div>
+      <SiteHeader />
+      <div className="mx-auto max-w-md px-4 py-20 text-center">
+        <div className="text-6xl">🖍️</div>
+        <h1 className="mt-4 font-display text-3xl font-bold">That page wandered off</h1>
+        <p className="mt-2 text-ink-soft">The link may be old, or the camera was removed.</p>
+        <Link href="/" className="btn btn-primary mt-6">Back home</Link>
+      </div>
+    </div>
+  );
+}
