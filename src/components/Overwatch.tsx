@@ -117,6 +117,8 @@ export default function Overwatch() {
   }
 
   function onSceneClick(e: ThreeEvent<MouseEvent>) {
+    // The group receives one event per mesh under the pointer; keep only the nearest hit.
+    e.stopPropagation();
     if (!editing || tool === "select" || e.delta > 6) return;
     const p = e.point;
     if (tool === "place") {
